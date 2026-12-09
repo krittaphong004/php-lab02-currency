@@ -72,7 +72,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && is_numeric($amount)) {
             <small class="opacity-75">โปรแกรมคำนวณอัตราแลกเปลี่ยนเงินตรา (8 สกุลเงิน)</small>
         </div>
         <div class="card-body p-4">
-            <form method="POST" action="lab02.php">
+            <form method="POST" action="index.php">
                 
                 <!-- 01 / INPUT NUMBER -->
                 <div class="mb-4">
@@ -125,7 +125,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && is_numeric($amount)) {
                 <!-- 05 / ACTIONS -->
                 <div class="d-flex gap-2">
                     <button type="submit" class="btn btn-primary btn-lg flex-grow-1">คำนวณ (Submit)</button>
-                    <a href="lab02.php" class="btn btn-outline-secondary btn-lg">ล้างข้อมูล (Reset)</a>
+                    <a href="index.php" class="btn btn-outline-secondary btn-lg">ล้างข้อมูล (Reset)</a>
                 </div>
 
             </form>
